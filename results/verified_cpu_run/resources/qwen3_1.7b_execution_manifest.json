@@ -1,0 +1,63 @@
+{
+  "experiment": "CivicAI CPU-only open-weight inference",
+  "created_at_utc": "2026-12-06T00:55:42Z",
+  "execution_method": "In-process execution of notebook code cells; Jupyter TCP kernel startup is restricted.",
+  "models_requested_in_order": [
+    "qwen3:1.7b"
+  ],
+  "models_with_records": {
+    "qwen3:1.7b": {
+      "model": "qwen3:1.7b",
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      },
+      "size": 1359293444,
+      "ollama_version": "0.40.21"
+    }
+  },
+  "checkpoint_case_rows_reused": 0,
+  "benchmark_sha256": "b708bf50f9b2e820d388c359429bdd4391974a3cdd591aa983b522f7263e45df",
+  "benchmark_cases": 72,
+  "benchmark_case_calls": 72,
+  "preflight_warmup_calls": 1,
+  "actual_inference_in_this_execution": true,
+  "consolidation_only": false,
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus": 9,
+    "system_memory_total_bytes": 10451402752,
+    "disk_free_after_bytes": 1021267968,
+    "ollama_model_storage_bytes": 9604624846,
+    "ollama_no_cloud": true,
+    "num_gpu": 0,
+    "inference_threads": 4,
+    "context_tokens": 2048
+  },
+  "resource_measurement": {
+    "elapsed_seconds": 43.36,
+    "sampling_interval_seconds": 0.5,
+    "sample_count": 86,
+    "peak_aggregate_process_tree_rss_bytes": 1782718464,
+    "mean_cpu_percent_of_logical_capacity": 38.582,
+    "p95_cpu_percent_of_logical_capacity": 44.969,
+    "peak_cpu_percent_of_logical_capacity": 45.196,
+    "memory_note": "Aggregate process-tree RSS may double-count shared memory mappings."
+  },
+  "paid_api_expenditure_usd": 0.0,
+  "execution_error": null,
+  "notebook_sha256": "5e655f70d97650c567897ef1bfc451a5070292d81afe99ee5ae243696ac255ad",
+  "baseline_case_results_sha256": "6e6a44ea7356f4d219d713225cb17223f9eb42009b60d5553e17e25ba78f5715"
+}

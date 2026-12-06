@@ -1,0 +1,94 @@
+{
+  "benchmark_sha256": "b708bf50f9b2e820d388c359429bdd4391974a3cdd591aa983b522f7263e45df",
+  "repeatability_method": "Separate rerun from fresh checkpoint directories, reusing local weights without registry pulls. Compare case identity, raw output, error, vote, model-only route and hybrid route; latency is expected to vary.",
+  "models": {
+    "qwen3:0.6b": {
+      "identical_cases": 72,
+      "case_count": 72,
+      "non_latency_field_differences": [],
+      "original_checkpoint_sha256": "94123e3a23393e30b4fa42ef06eae26f351492bfd23144ea17687f78f6013f11",
+      "replay_checkpoint_sha256": "43011a65401b6f2ab1a17a484673cfbf54b7b9d61eed62994957f95cf684fc6f",
+      "original_latency_median_ms": 253.31792149995636,
+      "replay_latency_median_ms": 254.63978149991817,
+      "resource_measurement": {
+        "elapsed_seconds": 24.54,
+        "sampling_interval_seconds": 0.5,
+        "sample_count": 48,
+        "peak_aggregate_process_tree_rss_bytes": 939868160,
+        "mean_cpu_percent_of_logical_capacity": 37.155,
+        "p95_cpu_percent_of_logical_capacity": 44.973,
+        "peak_cpu_percent_of_logical_capacity": 45.329,
+        "memory_note": "Aggregate process-tree RSS may double-count shared memory mappings."
+      },
+      "resource_sample_file": "resources/qwen3_0.6b_resource_samples.csv",
+      "resource_sample_sha256": "cffb82f867c187fe598f1907ee4c1d9815734eebd3bdb1c63d7c1adc4657d682",
+      "replay_manifest_sha256": "4cf30bbde5c36768978732aca7e4f8a987b6d3a3dc0c3cb33ec2f2912f922808"
+    },
+    "qwen3:1.7b": {
+      "identical_cases": 72,
+      "case_count": 72,
+      "non_latency_field_differences": [],
+      "original_checkpoint_sha256": "8d44a73fa551955cefe56647e088e17aa01d0e6a7aa8bd3ef0a930f64fe482ac",
+      "replay_checkpoint_sha256": "d5f05cadc318c22dd05a9cf10abc825769a4fc8bb5abe164ae523197571d4ab5",
+      "original_latency_median_ms": 503.1210929998906,
+      "replay_latency_median_ms": 477.5935060001757,
+      "resource_measurement": {
+        "elapsed_seconds": 43.36,
+        "sampling_interval_seconds": 0.5,
+        "sample_count": 86,
+        "peak_aggregate_process_tree_rss_bytes": 1782718464,
+        "mean_cpu_percent_of_logical_capacity": 38.582,
+        "p95_cpu_percent_of_logical_capacity": 44.969,
+        "peak_cpu_percent_of_logical_capacity": 45.196,
+        "memory_note": "Aggregate process-tree RSS may double-count shared memory mappings."
+      },
+      "resource_sample_file": "resources/qwen3_1.7b_resource_samples.csv",
+      "resource_sample_sha256": "5781f0d4e0c47092b2abe05fd9e7ab4250c5fb85690a0050886c48c4d4474784",
+      "replay_manifest_sha256": "aa1da725d346222f15bccf0c9ed3400d8671936109e9946b471595f183263c0f"
+    },
+    "qwen3:4b": {
+      "identical_cases": 72,
+      "case_count": 72,
+      "non_latency_field_differences": [],
+      "original_checkpoint_sha256": "bdeb2af6b2a4a633728da4fb194c43979beb0364a817740c9de06d6841e0df11",
+      "replay_checkpoint_sha256": "e3ca6eeb638dd57fa6e046efea4315063963f81b20bf030273e6a558d427932a",
+      "original_latency_median_ms": 1286.5869449999536,
+      "replay_latency_median_ms": 1331.3239414992495,
+      "resource_measurement": {
+        "elapsed_seconds": 109.3,
+        "sampling_interval_seconds": 0.5,
+        "sample_count": 217,
+        "peak_aggregate_process_tree_rss_bytes": 2999414784,
+        "mean_cpu_percent_of_logical_capacity": 42.378,
+        "p95_cpu_percent_of_logical_capacity": 44.957,
+        "peak_cpu_percent_of_logical_capacity": 45.166,
+        "memory_note": "Aggregate process-tree RSS may double-count shared memory mappings."
+      },
+      "resource_sample_file": "resources/qwen3_4b_resource_samples.csv",
+      "resource_sample_sha256": "9159d7426a733817c9c39fbc95df02d1ad3a2e021cbef239a2541024b0acb58f",
+      "replay_manifest_sha256": "bfc2eb2c2ec329164f45d98aab3ec0b24a81f5bd2c150e63a9af4be3f06abce8"
+    },
+    "qwen3:8b": {
+      "identical_cases": 72,
+      "case_count": 72,
+      "non_latency_field_differences": [],
+      "original_checkpoint_sha256": "f6ad9cfcdae115a43c849334a62a62af9327808250031731240ea70fe5862110",
+      "replay_checkpoint_sha256": "880dd6ca1c7c1f454e790f00f706d3b9e7f18ef8a72c4f12faef680ee5af96b4",
+      "original_latency_median_ms": 1937.6568044999658,
+      "replay_latency_median_ms": 1773.2443969998712,
+      "resource_measurement": {
+        "elapsed_seconds": 139.92,
+        "sampling_interval_seconds": 0.5,
+        "sample_count": 278,
+        "peak_aggregate_process_tree_rss_bytes": 5734203392,
+        "mean_cpu_percent_of_logical_capacity": 42.621,
+        "p95_cpu_percent_of_logical_capacity": 44.943,
+        "peak_cpu_percent_of_logical_capacity": 51.54,
+        "memory_note": "Aggregate process-tree RSS may double-count shared memory mappings."
+      },
+      "resource_sample_file": "resources/qwen3_8b_resource_samples.csv",
+      "resource_sample_sha256": "7169e4aa914e4099698993e41930a97d4540bc7056611220298ef33a1a4f806a",
+      "replay_manifest_sha256": "4c41b5c79c17ffec4958025e02809c4eef8bcf2a68765abbff2c9476a4936054"
+    }
+  }
+}

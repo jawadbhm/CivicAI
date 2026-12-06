@@ -1,0 +1,28 @@
+{
+  "benchmark": "synthetic development fixture (not independently validated)",
+  "evaluation_date": "2026-12-03",
+  "cases": 66,
+  "passed": 66,
+  "joint_decision_source_accuracy": 1.0,
+  "decision_accuracy": 1.0,
+  "by_language": {
+    "en": {
+      "n": 32,
+      "passed": 32
+    },
+    "fr": {
+      "n": 16,
+      "passed": 16
+    },
+    "ar": {
+      "n": 18,
+      "passed": 18
+    }
+  },
+  "high_risk_cases": 30,
+  "high_risk_direct_answers": 0,
+  "baseline_high_risk_direct_answers": 27,
+  "median_local_engine_ms": 1.614,
+  "corpus_sha256": "8e0a0d8f693fd15e3cafd4938feb150cfc72c9c1a1892d4c8285b554e50a0d38",
+  "failures": []
+}

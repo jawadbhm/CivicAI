@@ -1,0 +1,2 @@
+# Optional dependency for regenerating the formatted report and case study PDFs.
+reportlab==4.4.9

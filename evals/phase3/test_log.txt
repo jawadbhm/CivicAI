@@ -1,0 +1,5 @@
+........................................................................ [ 92%]
+......                                                                   [100%]
+78 passed in 1.65s
+Browser smoke: timeout (exit 124); no completed new browser validation.
+Live API: disabled, credential and SDK absent.

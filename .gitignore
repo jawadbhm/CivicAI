@@ -1,0 +1,17 @@
+.venv/
+.tools/
+__pycache__/
+.pytest_cache/
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.pyc
+CivicAI_CPU_results_local/
+CivicAI_CPU_results_*/
+CivicAI_CPU_Results.zip
+results/replay/
+ollama_models/
+ollama_home/
+models/
+*.gguf

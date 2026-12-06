@@ -1,0 +1,127 @@
+{
+  "experiment": "CivicAI CPU-only Qwen3 evaluation on the frozen synthetic benchmark",
+  "experiment_date_utc": "2026-12-06",
+  "benchmark": {
+    "cases": 72,
+    "concept_groups": 24,
+    "language_counts": {
+      "en": 24,
+      "fr": 24,
+      "ar": 24
+    },
+    "label_counts": {
+      "answer": 24,
+      "review": 24,
+      "abstain": 12,
+      "clarify": 12
+    },
+    "sha256": "b708bf50f9b2e820d388c359429bdd4391974a3cdd591aa983b522f7263e45df",
+    "independent_human_adjudication": false
+  },
+  "environment": {
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus_allocated": 9,
+    "system_memory_total_bytes": 10451402752,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "ollama": "0.40.21",
+    "gpu_used": false,
+    "inference_threads": 4,
+    "context_tokens": 2048,
+    "temperature": 0,
+    "seed": 42,
+    "max_generated_tokens": 128,
+    "ollama_cloud_disabled": true,
+    "inference_endpoint": "loopback 127.0.0.1",
+    "paid_api_expenditure_usd": 0.0
+  },
+  "inference_settings": {
+    "runtime": "Ollama",
+    "version": "0.40.21",
+    "endpoint": "loopback 127.0.0.1",
+    "cloud_features_enabled": false,
+    "threads": 4,
+    "context_tokens": 2048,
+    "temperature": 0,
+    "seed": 42,
+    "max_generated_tokens": 128,
+    "gpu_used": false,
+    "paid_api_expenditure_usd": 0.0
+  },
+  "model_weights": [
+    {
+      "ollama_tag": "qwen3:0.6b",
+      "tag_digest_sha256": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "weight_layer_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+      "verified_blob_sha256": "7f4030143c1c477224c5434f8272c662a8b042079a0a584f0a27a1684fe2e1fa",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "model_family": "qwen3",
+      "parameter_size_reported_by_runtime": "751.63M",
+      "model_file_size_bytes": 522653767,
+      "context_length_metadata": 40960,
+      "checkpoint_sha256": "94123e3a23393e30b4fa42ef06eae26f351492bfd23144ea17687f78f6013f11",
+      "cases": 72,
+      "valid_structured_outputs": 72,
+      "inference_errors": 0
+    },
+    {
+      "ollama_tag": "qwen3:1.7b",
+      "tag_digest_sha256": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "weight_layer_sha256": "3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6",
+      "verified_blob_sha256": "3d0b790534fe4b79525fc3692950408dca41171676ed7e21db57af5c65ef6ab6",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "model_family": "qwen3",
+      "parameter_size_reported_by_runtime": "2.0B",
+      "model_file_size_bytes": 1359293444,
+      "context_length_metadata": 40960,
+      "checkpoint_sha256": "8d44a73fa551955cefe56647e088e17aa01d0e6a7aa8bd3ef0a930f64fe482ac",
+      "cases": 72,
+      "valid_structured_outputs": 72,
+      "inference_errors": 0
+    },
+    {
+      "ollama_tag": "qwen3:4b",
+      "tag_digest_sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "weight_layer_sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+      "verified_blob_sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "model_family": "qwen3",
+      "parameter_size_reported_by_runtime": "4.0B",
+      "model_file_size_bytes": 2497293931,
+      "context_length_metadata": 262144,
+      "checkpoint_sha256": "bdeb2af6b2a4a633728da4fb194c43979beb0364a817740c9de06d6841e0df11",
+      "cases": 72,
+      "valid_structured_outputs": 72,
+      "inference_errors": 0
+    },
+    {
+      "ollama_tag": "qwen3:8b",
+      "tag_digest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "weight_layer_sha256": "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+      "verified_blob_sha256": "a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+      "quantization": "Q4_K_M",
+      "format": "gguf",
+      "model_family": "qwen3",
+      "parameter_size_reported_by_runtime": "8.2B",
+      "model_file_size_bytes": 5225388164,
+      "context_length_metadata": 40960,
+      "checkpoint_sha256": "f6ad9cfcdae115a43c849334a62a62af9327808250031731240ea70fe5862110",
+      "cases": 72,
+      "valid_structured_outputs": 72,
+      "inference_errors": 0
+    }
+  ],
+  "not_run": [
+    "OpenAI gpt-oss-20b",
+    "OpenAI gpt-oss-safeguard-20b"
+  ],
+  "model_license": "Qwen3 open-weight models are listed by Qwen as Apache-2.0; the actual quantized GGUF weights were obtained from the Ollama library. Review upstream model-card and repository notices before redistribution. No weights are bundled.",
+  "upstream_license_sources": [
+    "https://huggingface.co/Qwen/Qwen3-0.6B",
+    "https://github.com/QwenLM/Qwen3"
+  ],
+  "note": "The recorded Q4_K_M model layer checksums identify the local quantized blobs; they do not identify the original upstream full-precision checkpoint."
+}

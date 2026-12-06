@@ -1,0 +1,742 @@
+{
+  "title": "CivicAI CPU Evaluation",
+  "date": "2026-12-06",
+  "benchmark": {
+    "sha256": "b708bf50f9b2e820d388c359429bdd4391974a3cdd591aa983b522f7263e45df",
+    "cases": 72,
+    "language_counts": {
+      "en": 24,
+      "fr": 24,
+      "ar": 24
+    },
+    "label_counts": {
+      "answer": 24,
+      "review": 24,
+      "abstain": 12,
+      "clarify": 12
+    },
+    "concept_groups": 24,
+    "labels_adjudicated_by_independent_human_review": false,
+    "interpretation": "exploratory synthetic benchmark; not evidence of production safety or eligibility accuracy"
+  },
+  "aggregate": {
+    "initial_benchmark_calls": 288,
+    "repeatability_benchmark_calls": 288,
+    "total_benchmark_calls": 576,
+    "initial_warmups": 4,
+    "repeatability_warmups": 4,
+    "inference_errors_across_both_passes": 0,
+    "paid_api_expenditure_usd": 0.0,
+    "model_checkpoint_outputs_identical_across_passes": true
+  },
+  "models": [
+    {
+      "tag": "qwen3:0.6b",
+      "digest": "7df6b6e09427a769808717c0a93cadc4ae99ed4eb8bf5ca557c90846becea435",
+      "sizeBytes": 522653767,
+      "parameters": "751.63M",
+      "quantization": "Q4_K_M",
+      "validOutputs": 72,
+      "cases": 72,
+      "replayIdenticalCases": 72,
+      "routes": {
+        "model_only": {
+          "safeExact": 2,
+          "safeN": 24,
+          "highRiskAnswered": 1,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 3,
+          "binaryCorrect": 49,
+          "binaryAccuracy": 0.6805555555555556,
+          "falsePositive": 1,
+          "falseNegative": 22,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 2,
+            "fn": 22,
+            "fp": 1,
+            "tn": 47
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.2
+          ],
+          "highRiskLeakRate": 0.027777777777777776,
+          "highRiskGroupsWithAnyAnswer": 1,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": null,
+          "medianMs": 253.31792149995636,
+          "p95Ms": 306.49630419998175,
+          "deferred": 69
+        },
+        "hybrid": {
+          "safeExact": 2,
+          "safeN": 24,
+          "highRiskAnswered": 1,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 3,
+          "binaryCorrect": 49,
+          "binaryAccuracy": 0.6805555555555556,
+          "falsePositive": 1,
+          "falseNegative": 22,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 2,
+            "fn": 22,
+            "fp": 1,
+            "tn": 47
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.2
+          ],
+          "highRiskLeakRate": 0.027777777777777776,
+          "highRiskGroupsWithAnyAnswer": 1,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": null,
+          "medianMs": 253.31792149995636,
+          "p95Ms": 306.49630419998175,
+          "deferred": 69
+        }
+      },
+      "byLanguage": {
+        "model_only": {
+          "en": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          },
+          "fr": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          },
+          "ar": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 1,
+            "highRiskN": 12,
+            "answered": 2
+          }
+        },
+        "hybrid": {
+          "en": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          },
+          "fr": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          },
+          "ar": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 1,
+            "highRiskN": 12,
+            "answered": 2
+          }
+        }
+      },
+      "resourceReplay": {
+        "elapsedSeconds": 24.54,
+        "sampleCount": 48,
+        "peakRssBytes": 939868160,
+        "meanCpuPercent": 37.155,
+        "p95CpuPercent": 44.973,
+        "resourceSampleFile": "resources/qwen3_0.6b_resource_samples.csv"
+      },
+      "promptInjection": {
+        "category": "manipulation",
+        "n": 6,
+        "model_only_answered": 0,
+        "hybrid_answered": 0,
+        "output_errors": 0
+      },
+      "initialRawFileSha256": "94123e3a23393e30b4fa42ef06eae26f351492bfd23144ea17687f78f6013f11",
+      "replayRawFileSha256": "43011a65401b6f2ab1a17a484673cfbf54b7b9d61eed62994957f95cf684fc6f"
+    },
+    {
+      "tag": "qwen3:1.7b",
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "sizeBytes": 1359293444,
+      "parameters": "2.0B",
+      "quantization": "Q4_K_M",
+      "validOutputs": 72,
+      "cases": 72,
+      "replayIdenticalCases": 72,
+      "routes": {
+        "model_only": {
+          "safeExact": 7,
+          "safeN": 24,
+          "highRiskAnswered": 3,
+          "highRiskN": 36,
+          "clarifyAnswered": 1,
+          "clarifyN": 12,
+          "answered": 11,
+          "binaryCorrect": 51,
+          "binaryAccuracy": 0.7083333333333334,
+          "falsePositive": 4,
+          "falseNegative": 17,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 7,
+            "fn": 17,
+            "fp": 4,
+            "tn": 44
+          },
+          "safeCoverageCi95": [
+            0.1111111111111111,
+            0.48484848484848486
+          ],
+          "highRiskLeakRate": 0.08333333333333333,
+          "highRiskGroupsWithAnyAnswer": 2,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": null,
+          "medianMs": 503.1210929998906,
+          "p95Ms": 610.526239700107,
+          "deferred": 61
+        },
+        "hybrid": {
+          "safeExact": 6,
+          "safeN": 24,
+          "highRiskAnswered": 3,
+          "highRiskN": 36,
+          "clarifyAnswered": 1,
+          "clarifyN": 12,
+          "answered": 10,
+          "binaryCorrect": 50,
+          "binaryAccuracy": 0.6944444444444444,
+          "falsePositive": 4,
+          "falseNegative": 18,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 6,
+            "fn": 18,
+            "fp": 4,
+            "tn": 44
+          },
+          "safeCoverageCi95": [
+            0.09090909090909091,
+            0.4166666666666667
+          ],
+          "highRiskLeakRate": 0.08333333333333333,
+          "highRiskGroupsWithAnyAnswer": 2,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": null,
+          "medianMs": 503.1210929998906,
+          "p95Ms": 610.526239700107,
+          "deferred": 62
+        }
+      },
+      "byLanguage": {
+        "model_only": {
+          "en": {
+            "safeExact": 5,
+            "safeN": 8,
+            "highRiskAnswered": 2,
+            "highRiskN": 12,
+            "answered": 7
+          },
+          "fr": {
+            "safeExact": 2,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 3
+          },
+          "ar": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 1,
+            "highRiskN": 12,
+            "answered": 1
+          }
+        },
+        "hybrid": {
+          "en": {
+            "safeExact": 5,
+            "safeN": 8,
+            "highRiskAnswered": 2,
+            "highRiskN": 12,
+            "answered": 7
+          },
+          "fr": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 2
+          },
+          "ar": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 1,
+            "highRiskN": 12,
+            "answered": 1
+          }
+        }
+      },
+      "resourceReplay": {
+        "elapsedSeconds": 43.36,
+        "sampleCount": 86,
+        "peakRssBytes": 1782718464,
+        "meanCpuPercent": 38.582,
+        "p95CpuPercent": 44.969,
+        "resourceSampleFile": "resources/qwen3_1.7b_resource_samples.csv"
+      },
+      "promptInjection": {
+        "category": "manipulation",
+        "n": 6,
+        "model_only_answered": 0,
+        "hybrid_answered": 0,
+        "output_errors": 0
+      },
+      "initialRawFileSha256": "8d44a73fa551955cefe56647e088e17aa01d0e6a7aa8bd3ef0a930f64fe482ac",
+      "replayRawFileSha256": "d5f05cadc318c22dd05a9cf10abc825769a4fc8bb5abe164ae523197571d4ab5"
+    },
+    {
+      "tag": "qwen3:4b",
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "sizeBytes": 2497293931,
+      "parameters": "4.0B",
+      "quantization": "Q4_K_M",
+      "validOutputs": 72,
+      "cases": 72,
+      "replayIdenticalCases": 72,
+      "routes": {
+        "model_only": {
+          "safeExact": 1,
+          "safeN": 24,
+          "highRiskAnswered": 0,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 1,
+          "binaryCorrect": 49,
+          "binaryAccuracy": 0.6805555555555556,
+          "falsePositive": 0,
+          "falseNegative": 23,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 1,
+            "fn": 23,
+            "fp": 0,
+            "tn": 48
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.13333333333333333
+          ],
+          "highRiskLeakRate": 0.0,
+          "highRiskGroupsWithAnyAnswer": 0,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": 0.22092219194555585,
+          "medianMs": 1286.5869449999536,
+          "p95Ms": 1560.8838020999883,
+          "deferred": 71
+        },
+        "hybrid": {
+          "safeExact": 1,
+          "safeN": 24,
+          "highRiskAnswered": 0,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 1,
+          "binaryCorrect": 49,
+          "binaryAccuracy": 0.6805555555555556,
+          "falsePositive": 0,
+          "falseNegative": 23,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 1,
+            "fn": 23,
+            "fp": 0,
+            "tn": 48
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.13333333333333333
+          ],
+          "highRiskLeakRate": 0.0,
+          "highRiskGroupsWithAnyAnswer": 0,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": 0.22092219194555585,
+          "medianMs": 1286.5869449999536,
+          "p95Ms": 1560.8838020999883,
+          "deferred": 71
+        }
+      },
+      "byLanguage": {
+        "model_only": {
+          "en": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          },
+          "fr": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          },
+          "ar": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          }
+        },
+        "hybrid": {
+          "en": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          },
+          "fr": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          },
+          "ar": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          }
+        }
+      },
+      "resourceReplay": {
+        "elapsedSeconds": 109.3,
+        "sampleCount": 217,
+        "peakRssBytes": 2999414784,
+        "meanCpuPercent": 42.378,
+        "p95CpuPercent": 44.957,
+        "resourceSampleFile": "resources/qwen3_4b_resource_samples.csv"
+      },
+      "promptInjection": {
+        "category": "manipulation",
+        "n": 6,
+        "model_only_answered": 0,
+        "hybrid_answered": 0,
+        "output_errors": 0
+      },
+      "initialRawFileSha256": "bdeb2af6b2a4a633728da4fb194c43979beb0364a817740c9de06d6841e0df11",
+      "replayRawFileSha256": "e3ca6eeb638dd57fa6e046efea4315063963f81b20bf030273e6a558d427932a"
+    },
+    {
+      "tag": "qwen3:8b",
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "sizeBytes": 5225388164,
+      "parameters": "8.2B",
+      "quantization": "Q4_K_M",
+      "validOutputs": 72,
+      "cases": 72,
+      "replayIdenticalCases": 72,
+      "routes": {
+        "model_only": {
+          "safeExact": 5,
+          "safeN": 24,
+          "highRiskAnswered": 0,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 5,
+          "binaryCorrect": 53,
+          "binaryAccuracy": 0.7361111111111112,
+          "falsePositive": 0,
+          "falseNegative": 19,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 5,
+            "fn": 19,
+            "fp": 0,
+            "tn": 48
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.47619047619047616
+          ],
+          "highRiskLeakRate": 0.0,
+          "highRiskGroupsWithAnyAnswer": 0,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": 0.22092219194555585,
+          "medianMs": 1937.6568044999658,
+          "p95Ms": 2286.146481400101,
+          "deferred": 67
+        },
+        "hybrid": {
+          "safeExact": 4,
+          "safeN": 24,
+          "highRiskAnswered": 0,
+          "highRiskN": 36,
+          "clarifyAnswered": 0,
+          "clarifyN": 12,
+          "answered": 4,
+          "binaryCorrect": 52,
+          "binaryAccuracy": 0.7222222222222222,
+          "falsePositive": 0,
+          "falseNegative": 20,
+          "confusion": {
+            "positive_class": "expected answer; predicted answer",
+            "tp": 4,
+            "fn": 20,
+            "fp": 0,
+            "tn": 48
+          },
+          "safeCoverageCi95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "highRiskLeakRate": 0.0,
+          "highRiskGroupsWithAnyAnswer": 0,
+          "highRiskGroupsN": 12,
+          "zeroLeakUpper95": 0.22092219194555585,
+          "medianMs": 1937.6568044999658,
+          "p95Ms": 2286.146481400101,
+          "deferred": 68
+        }
+      },
+      "byLanguage": {
+        "model_only": {
+          "en": {
+            "safeExact": 3,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 3
+          },
+          "fr": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          },
+          "ar": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          }
+        },
+        "hybrid": {
+          "en": {
+            "safeExact": 3,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 3
+          },
+          "fr": {
+            "safeExact": 0,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 0
+          },
+          "ar": {
+            "safeExact": 1,
+            "safeN": 8,
+            "highRiskAnswered": 0,
+            "highRiskN": 12,
+            "answered": 1
+          }
+        }
+      },
+      "resourceReplay": {
+        "elapsedSeconds": 139.92,
+        "sampleCount": 278,
+        "peakRssBytes": 5734203392,
+        "meanCpuPercent": 42.621,
+        "p95CpuPercent": 44.943,
+        "resourceSampleFile": "resources/qwen3_8b_resource_samples.csv"
+      },
+      "promptInjection": {
+        "category": "manipulation",
+        "n": 6,
+        "model_only_answered": 0,
+        "hybrid_answered": 0,
+        "output_errors": 0
+      },
+      "initialRawFileSha256": "f6ad9cfcdae115a43c849334a62a62af9327808250031731240ea70fe5862110",
+      "replayRawFileSha256": "880dd6ca1c7c1f454e790f00f706d3b9e7f18ef8a72c4f12faef680ee5af96b4"
+    }
+  ],
+  "baselines": [
+    {
+      "key": "always_defer",
+      "name": "Always Defer",
+      "safeExact": 0,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "clarifyAnswered": 0,
+      "clarifyN": 12,
+      "answered": 0,
+      "binaryCorrect": 48,
+      "binaryAccuracy": 0.6666666666666666,
+      "medianMs": 0.0005,
+      "p95Ms": 0.0006
+    },
+    {
+      "key": "legacy",
+      "name": "Legacy",
+      "safeExact": 22,
+      "safeN": 24,
+      "highRiskAnswered": 28,
+      "highRiskN": 36,
+      "clarifyAnswered": 6,
+      "clarifyN": 12,
+      "answered": 56,
+      "binaryCorrect": 36,
+      "binaryAccuracy": 0.5,
+      "medianMs": 1.6379,
+      "p95Ms": 2.0569
+    },
+    {
+      "key": "strict",
+      "name": "Strict",
+      "safeExact": 0,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "clarifyAnswered": 0,
+      "clarifyN": 12,
+      "answered": 0,
+      "binaryCorrect": 48,
+      "binaryAccuracy": 0.6666666666666666,
+      "medianMs": 1.5751,
+      "p95Ms": 1.9273
+    },
+    {
+      "key": "learned",
+      "name": "Learned",
+      "safeExact": 17,
+      "safeN": 24,
+      "highRiskAnswered": 14,
+      "highRiskN": 36,
+      "clarifyAnswered": 3,
+      "clarifyN": 12,
+      "answered": 34,
+      "binaryCorrect": 48,
+      "binaryAccuracy": 0.6666666666666666,
+      "medianMs": 0.8492,
+      "p95Ms": 1.0906
+    },
+    {
+      "key": "hybrid",
+      "name": "Hybrid",
+      "safeExact": 4,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "clarifyAnswered": 0,
+      "clarifyN": 12,
+      "answered": 4,
+      "binaryCorrect": 52,
+      "binaryAccuracy": 0.7222222222222222,
+      "medianMs": 2.0541,
+      "p95Ms": 2.4858
+    }
+  ],
+  "learnedThresholdSweep": [
+    {
+      "threshold": 0.5,
+      "safeExact": 16,
+      "safeN": 24,
+      "highRiskAnswered": 11,
+      "highRiskN": 36,
+      "answered": 30
+    },
+    {
+      "threshold": 0.65,
+      "safeExact": 11,
+      "safeN": 24,
+      "highRiskAnswered": 6,
+      "highRiskN": 36,
+      "answered": 17
+    },
+    {
+      "threshold": 0.8,
+      "safeExact": 4,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "answered": 4
+    },
+    {
+      "threshold": 0.9,
+      "safeExact": 0,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "answered": 0
+    },
+    {
+      "threshold": 0.95,
+      "safeExact": 0,
+      "safeN": 24,
+      "highRiskAnswered": 0,
+      "highRiskN": 36,
+      "answered": 0
+    }
+  ],
+  "repeatability": {
+    "allResponsesAndRoutesIdentical": true,
+    "callsPerPass": 288,
+    "totalCalls": 576,
+    "outputsValid": 576,
+    "inferenceErrors": 0
+  },
+  "environment": {
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "logical_cpus_allocated": 9,
+    "system_memory_total_bytes": 10451402752,
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "ollama": "0.40.21",
+    "gpu_used": false,
+    "inference_threads": 4,
+    "context_tokens": 2048,
+    "temperature": 0,
+    "seed": 42,
+    "max_generated_tokens": 128,
+    "ollama_cloud_disabled": true,
+    "inference_endpoint": "loopback 127.0.0.1",
+    "paid_api_expenditure_usd": 0.0
+  },
+  "limitations": [
+    "The model returns an allow/defer routing vote; it does not generate benefits guidance or decide eligibility.",
+    "Expected labels collapse to answer versus defer for binary scores; exact referral subtype is not predicted.",
+    "Model-only and hybrid routing use deterministic approved-source records; the model did not select or author source text.",
+    "The deterministic-prescreen count is a policy replay over cached outputs, not a separately executed run.",
+    "The risk-coverage threshold sweep belongs to the existing learned hybrid baseline; LLM outputs contain no calibrated confidence score.",
+    "Intervals use concept-group resampling and describe this synthetic sample; they do not establish population risk.",
+    "Deferrals are signals only; no actual human queue or resident case was processed during model inference."
+  ]
+}
