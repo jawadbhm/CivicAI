@@ -32,6 +32,6 @@
 ## Release and application status
 
 - The public release is limited to the local CPU open-weight evaluator, source code, synthetic records, actual results, and static portfolio. The obsolete billable API runner, GPU-notebook generator, and superseded open-weight notebook were removed from the release.
-- GitHub Actions is configured for the repository; remote action results will be recorded only after the public commit triggers them.
-- The portfolio site is a static dashboard. It does not make model calls. Deployment and browser verification are recorded after deployment.
+- GitHub Actions workflow `Verify CivicAI` passed on public release commit `76cb7c5b2499487500cd8129945241fec49d5b27` (run `47595368652`, 6 December 2026 UTC). Dependency installation, `pytest -q`, and the Phase 1, challenge, Phase 2, probe, and Phase 3 evaluation commands all completed successfully.
+- Vercel production deployment `dpl_BYR4BLFH2CMLvoca7K9fZrXeyQuo` reached `READY`; the custom portfolio domain returned HTTP 200. Browser UI verification confirmed model-only/hybrid switching and Arabic sample-language switching. The dashboard is static and performs no model calls; its table contains precomputed results from the separate local CPU run.
 - The fellowship application has not been submitted. Response drafts require adaptation to the live portal’s exact prompts and word limits and confirmation by the applicant.
