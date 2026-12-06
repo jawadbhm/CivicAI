@@ -4,10 +4,13 @@ CivicAI is an independent research prototype for conservative public-benefit inf
 
 **This is not a government service, benefits eligibility tool, staffed referral queue, or production system.** The research benchmark is synthetic. Do not enter resident information. The hosted portfolio is a static research dashboard and performs no model inference.
 
+**Live portfolio:** [civicai-portfolio.vercel.app](https://civicai-portfolio.vercel.app/) · [Source and reproducibility](https://github.com/jawadbhm/CivicAI)
+
 ## Verified project status (6 December 2026)
 
 - The frozen Phase 3 benchmark contains **72 synthetic cases**, arranged as **24 concept groups** in English, French, and Arabic (24 cases per language). Its SHA-256 is `b708bf50f9b2e820d388c359429bdd4391974a3cdd591aa983b522f7263e45df`.
 - **86 automated tests pass** in the current source tree, including checks of the frozen benchmark checksum, routing metrics, strict structured-output validation, and pinned model digests.
+- The public GitHub Actions workflow passed on the release commit, including pytest and the Phase 1, challenge, Phase 2, probe, and Phase 3 evaluation commands.
 - Two complete inference passes were performed: **576 benchmark calls** (288 initial plus 288 isolated repeatability calls) and eight warmups. Each model received the same 72 cases twice. Every response and route decision matched case by case between passes; all 576 outputs were valid structured decisions, with zero inference errors. No GPU or paid model API was used; recorded paid API expenditure was $0.
 - The isolated repeatability runs reused local weights without registry pulls, on a host with 9 logical CPUs and 9.7 GiB system memory. They used a 2,048-token context, four inference threads, and CPU only. Per-model wall time was 24.54s, 43.36s, 109.30s, and 139.92s for 0.6B, 1.7B, 4B, and 8B; peak process-tree RSS was approximately 0.88, 1.66, 2.79, and 5.34 GiB. All four per-sample resource traces are retained. The initial pass was slower for the larger models (163.26s for 4B and 260.44s for 8B); its resource traces were replaced during consolidation, so those initial durations remain separate from the fully sampled replay.
 - All model results are deliberately conservative: model-only exact-source answers were 2/24, 7/24, 1/24, and 5/24 respectively; high-risk answers were 1/36, 3/36, 0/36, and 0/36. The 8B model answered only 5/72 cases. Zero observed high-risk answers in a tiny synthetic test is not evidence of production safety.
@@ -78,7 +81,7 @@ flowchart TD
     F --> B
 ```
 
-The deployed research demo is a static portfolio page. It does not send inputs to a model or create human referrals. The application’s current `/health` endpoint reports `model_inference: not_enabled`. The experimental evaluation is an offline engineering record, not a deployed service.
+The deployed [research demo](https://civicai-portfolio.vercel.app/) is a static portfolio page. It does not send inputs to a model or create human referrals. The application’s current `/health` endpoint reports `model_inference: not_enabled`. The experimental evaluation is an offline engineering record, not a deployed service.
 
 ## Limitations and next evidence
 
